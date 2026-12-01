@@ -1,0 +1,15 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Exclude PDFs from site repo
+*.pdf
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
