@@ -5,6 +5,7 @@ Personal portfolio website.
 ## Files
 
 - `aditya_more_portfolio.html` — main portfolio page
+- `profile.jpg` — profile photograph (nav logo + hero portrait)
 
 ## Deploy
 
